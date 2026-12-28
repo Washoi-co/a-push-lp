@@ -1,0 +1,12 @@
+Unsplash の写真（Unsplash License・無料版。Unsplash+ は使っていない）。2026-11-28 に Claude Code が選んで保存。
+AI で作った画像ではない。人物は A-PUSH の生徒・先生ではない（場面の写真として使う）。
+
+u-meeting.jpg   https://unsplash.com/photos/faEfWCdOKIg   会議室の打ち合わせ
+u-videocall.jpg https://unsplash.com/photos/smgTvepind4   オンライン会議の画面
+u-talk.jpg      https://unsplash.com/photos/E3TJIo5E9Gg   オフィスで話す2人
+u-office.jpg    https://unsplash.com/photos/aoweP90-XwM   机で話す2人
+u-exec.jpg      https://unsplash.com/photos/xj8qrWvuOEs   ノートPCに向かうビジネスパーソン
+u-tokyo.jpg     https://unsplash.com/photos/f77UJy0_iW8   東京のビル
+p-team.jpg      https://unsplash.com/photos/bCMpeLcfWPw   笑顔で話すチーム（縦）
+p-deal.jpg      https://unsplash.com/photos/alw-CwGFmwQ   スマホを見ながら話す2人（縦）
+p-laptop.jpg    https://unsplash.com/photos/B_DJO2-K22M   ノートPCを囲む2人（縦）
